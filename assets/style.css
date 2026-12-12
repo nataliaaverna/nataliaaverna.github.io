@@ -211,10 +211,9 @@
 @media(min-width:721px) and (max-width:1100px){.header-inner{flex-wrap:wrap;padding-top:20px;padding-bottom:16px;gap:12px}.header-links{width:100%;justify-content:space-between}.main-nav{flex-wrap:wrap}}
 
 .bibliography{list-style:none;padding:0;margin:0}
-.bibliography>li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;border-top:1px solid var(--line);padding:24px 0;scroll-margin-top:24px}
+.bibliography>.bib-entry{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;border-top:1px solid var(--line);padding:24px 0;scroll-margin-top:24px}
 .bibliography .bib-number{font:400 19px/1.5 'Source Serif 4',Georgia,serif;color:var(--accent)}
 .bibliography article h2{font-size:23px;line-height:1.3;letter-spacing:0;margin:0 0 7px;text-wrap:pretty}
 .bibliography .bib-authors{font-size:15px;line-height:1.65;font-weight:400;margin:0}
-.bib-authors .bib-self{font-weight:500}
 .bib-links{display:flex;align-items:center;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:14px;margin-top:12px}
-@media(max-width:550px){.bibliography>li{gap:10px;padding:20px 0}.bibliography article h2{font-size:21px}}
+@media(max-width:550px){.bibliography>.bib-entry{gap:10px;padding:20px 0}.bibliography article h2{font-size:20px;line-height:1.32;text-wrap:balance}.bibliography .bib-number{font-size:17px}.bibliography .bib-authors{font-size:14px;line-height:1.6}.bib-links{gap:10px 16px}.bib-links .resource-button{min-height:44px}}
